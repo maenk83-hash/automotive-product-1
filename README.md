@@ -1,1 +1,3 @@
-# automotive-product-1
+# Automotive Product Catalog
+
+Dummy project untuk katalog produk otomotif.
